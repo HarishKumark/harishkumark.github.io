@@ -1,0 +1,1803 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Harish Kumar Korada | Java, Scala &amp; Applied AI</title>
+    <meta
+      name="description"
+      content="Edinburgh-based software engineer with 10+ years in public services, fintech and telecoms. Explore Java and Scala backend work, Kafka services and AI search projects."
+    />
+    <meta name="theme-color" content="#0c0d10" />
+    <link rel="canonical" href="https://harish-korada.vercel.app/" />
+    <meta property="og:url" content="https://harish-korada.vercel.app/" />
+    <meta property="og:title" content="Harish Kumar Korada | Backend Engineer &amp; Applied AI" />
+    <meta
+      property="og:description"
+      content="Java and Scala services, event processing and AI search tools. Explore the work, the code and the engineering decisions behind it."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_GB" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGFyaWEtaGlkZGVuPSJ0cnVlIiB2aWV3Qm94PSIwIDAgNjAgMzYiIGZpbGw9IiNmOGM4NGMiPjxwYXRoIGQ9Ik0yIDJoOHYxMmgxM1YyaDh2MTRMNDYgMmgxMUw0MCAxOGwxOCAxNkg0NkwzMSAyMHYxNGgtOFYyMkgxMHYxMkgyeiIvPjwvc3ZnPg=="
+    />
+    <script>
+      try {
+        if (localStorage.getItem('hk-theme') === 'light')
+          document.documentElement.dataset.theme = 'light';
+      } catch {}
+      document.documentElement.classList.add('js');
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Harish Kumar Korada",
+        "jobTitle": "Software Engineer",
+        "url": "https://harish-korada.vercel.app/",
+        "sameAs": ["https://github.com/HarishKumark", "https://www.linkedin.com/in/korada-harish-kumar/"],
+        "knowsAbout": ["Java", "Scala", "Spring Boot", "Applied AI", "Automated testing"]
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip">Skip to content</a>
+    <header>
+      <div class="wrap header-inner">
+        <a class="home" href="#top" aria-label="Harish Kumar Korada home"
+          ><svg class="brand" aria-hidden="true" viewBox="0 0 60 36" fill="currentColor">
+            <path d="M2 2h8v12h13V2h8v14L46 2h11L40 18l18 16H46L31 20v14h-8V22H10v12H2z" /></svg
+        ></a>
+        <nav id="navigation" aria-label="Main">
+          <a href="#top">Home</a><a href="#work">Projects</a><a href="#experience">Experience</a
+          ><a href="#tools">Skills</a><a href="#certifications">Certifications</a>
+        </nav>
+        <div class="header-actions">
+          <button class="theme icon-link" type="button" aria-label="Switch to light mode">
+            <svg
+              aria-hidden="true"
+              class="icon sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 1v2m0 18v2M1 12h2m18 0h2M4.3 4.3l1.4 1.4m12.6 12.6 1.4 1.4M4.3 19.7l1.4-1.4M18.3 5.7l1.4-1.4"
+              /></svg
+            ><svg
+              aria-hidden="true"
+              class="icon moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 14A9.5 9.5 0 0 1 10 3 9.6 9.6 0 1 0 21 14Z" />
+            </svg>
+          </button>
+          <a class="contact-link" href="#contact"
+            ><svg
+              aria-hidden="true"
+              class="icon mail"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="4.5" width="20" height="15" rx="3" />
+              <path d="m3 6 9 7 9-7" />
+            </svg>
+            Get in touch</a
+          >
+          <button
+            class="mobile icon-link"
+            aria-label="Open menu"
+            aria-controls="navigation"
+            aria-expanded="false"
+          >
+            <svg
+              aria-hidden="true"
+              class="icon menu"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 6h18M3 12h18M3 18h18" /></svg
+            ><svg
+              aria-hidden="true"
+              class="icon close"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 5 14 14M5 19 19 5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main-content">
+      <section id="top" class="hero" aria-labelledby="name">
+        <div class="wrap lead">
+          <div class="intro">
+            <div class="status">
+              <span class="open">Open to work</span
+              ><span
+                ><svg
+                  aria-hidden="true"
+                  class="icon pin"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z" />
+                  <circle cx="12" cy="10" r="2.8" />
+                </svg>
+                Edinburgh, UK</span
+              >
+            </div>
+            <h1 id="name">Harish Kumar<br />Korada<span>.</span></h1>
+            <p class="role-title">Backend Engineer <span>/</span> Applied AI</p>
+            <p class="bio">
+              I build Java and Scala services and AI-powered search tools. I bring 10+ years of experience
+              across public services, fintech and telecoms.
+            </p>
+            <div class="actions">
+              <a href="#work" class="btn primary"
+                ><svg
+                  aria-hidden="true"
+                  class="icon grid"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="3" width="7" height="7" rx="1.2" />
+                  <rect x="3" y="14" width="7" height="7" rx="1.2" />
+                  <rect x="14" y="3" width="7" height="7" rx="1.2" />
+                  <rect x="14" y="14" width="7" height="7" rx="1.2" />
+                </svg>
+                View projects</a
+              >
+              <a
+                class="btn cv"
+                href="assets/Harish_Kumar_Korada_CV.pdf"
+                download="Harish_Kumar_Korada_CV.pdf"
+                ><svg
+                  aria-hidden="true"
+                  class="icon download"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4" />
+                </svg>
+                Download CV</a
+              >
+              <div class="socials">
+                <a
+                  href="https://github.com/HarishKumark"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-link"
+                  aria-label="GitHub"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg></a
+                ><a
+                  href="https://www.linkedin.com/in/korada-harish-kumar/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-link"
+                  aria-label="LinkedIn"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon linkedin"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M3.35 1.5h17.3a1.85 1.85 0 0 1 1.85 1.85v17.3a1.85 1.85 0 0 1-1.85 1.85H3.35a1.85 1.85 0 0 1-1.85-1.85V3.35A1.85 1.85 0 0 1 3.35 1.5ZM5 9.4V19h3V9.4H5Zm1.5-4.9A1.75 1.75 0 1 0 6.5 8a1.75 1.75 0 0 0 0-3.5ZM10 9.4V19h3v-4.8c0-1.4.42-2.42 1.86-2.42s1.64 1.16 1.64 2.52V19h3v-5.26c0-2.83-.78-4.6-3.52-4.6-1.44 0-2.53.76-3.02 1.58V9.4H10Z"
+                      fill-rule="evenodd"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="scene">
+            <canvas width="1320" height="1120" id="mesh" aria-hidden="true"></canvas>
+            <canvas width="1320" height="1120" id="lights" aria-hidden="true"></canvas>
+            <button type="button" id="motion" class="icon-link" hidden aria-label="Pause animation">
+              <svg
+                aria-hidden="true"
+                class="icon pause"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M8 5v14m8-14V5" stroke-width="3" /></svg
+              ><svg
+                aria-hidden="true"
+                class="icon play"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 4v16l13-8Z" fill="currentColor" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <ul class="technologies" aria-label="Core technologies">
+          <li><img src="assets/icons/java.svg" alt="" width="32" height="32" />Java</li>
+          <li><img src="assets/icons/scala.svg" alt="" width="32" height="32" />Scala</li>
+          <li><img src="assets/icons/spring.svg" alt="" width="32" height="32" />Spring Boot</li>
+          <li><img src="assets/icons/python.svg" alt="" width="32" height="32" />Python</li>
+          <li><img src="assets/icons/apachekafka.svg" alt="" width="32" height="32" />Kafka</li>
+          <li><img src="assets/icons/docker.svg" alt="" width="32" height="32" />Docker</li>
+          <li><img src="assets/icons/postgresql.svg" alt="" width="32" height="32" />PostgreSQL</li>
+        </ul>
+      </section>
+
+      <section id="work" class="wrap section" aria-labelledby="projects-title">
+        <div class="section-header">
+          <h2 id="projects-title">Selected projects<span>.</span></h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" data-category="all" aria-pressed="true">All</button>
+            <button type="button" data-category="backend" aria-pressed="false">Backend</button>
+            <button type="button" data-category="ai" aria-pressed="false">Applied AI</button>
+          </div>
+        </div>
+        <div class="projects">
+          <article class="project p0" data-groups="backend ai">
+            <div class="cover">
+              <svg
+                viewBox="0 0 400 190"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                class="drawing"
+                fill="none"
+                stroke="currentColor"
+              >
+                <defs>
+                  <pattern id="dots0" width="15" height="15" patternUnits="userSpaceOnUse">
+                    <circle cx="5" cy="5" r=".75" fill="currentColor" stroke="none" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="190" fill="url(#dots0)" opacity=".27" stroke="none" />
+                <g opacity=".16">
+                  <path d="M0 47H400M0 95H400M0 143H400M80 0V190M160 0V190M240 0V190M320 0V190" />
+                </g>
+                <path opacity=".7" d="M0 130V143" />
+                <rect x="-3" width="6" y="135" height="3" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M0 190v-12" />
+                <path opacity=".7" d="M12 127V125" />
+                <rect x="9" width="6" y="117" height="18" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M12 190v-22" />
+                <path opacity=".7" d="M24 109V129" />
+                <rect x="21" width="6" y="117" height="4" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M24 190v-25" />
+                <path opacity=".7" d="M36 113V132" />
+                <rect x="33" width="6" y="121" height="3" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M36 190v-17" />
+                <path opacity=".7" d="M48 116V136" />
+                <rect x="45" width="6" y="124" height="4" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M48 190v-23" />
+                <path opacity=".7" d="M60 120V116" />
+                <rect x="57" width="6" y="108" height="20" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M60 190v-36" />
+                <path opacity=".7" d="M72 100V115" />
+                <rect x="69" width="6" y="107" height="1" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M72 190v-23" />
+                <path opacity=".7" d="M84 99V110" />
+                <rect x="81" width="6" y="102" height="5" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M84 190v-20" />
+                <path opacity=".7" d="M96 94V105" />
+                <rect x="93" width="6" y="97" height="5" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M96 190v-15" />
+                <path opacity=".7" d="M108 89V94" />
+                <rect x="105" width="6" y="86" height="11" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M108 190v-22" />
+                <path opacity=".7" d="M120 78V99" />
+                <rect x="117" width="6" y="86" height="5" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M120 190v-18" />
+                <path opacity=".7" d="M132 83V85" />
+                <rect x="129" width="6" y="77" height="14" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M132 190v-26" />
+                <path opacity=".7" d="M144 69V71" />
+                <rect x="141" width="6" y="63" height="14" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M144 190v-31" />
+                <path opacity=".7" d="M156 55V76" />
+                <rect x="153" width="6" y="63" height="5" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M156 190v-20" />
+                <path opacity=".7" d="M168 60V87" />
+                <rect x="165" width="6" y="68" height="11" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M168 190v-36" />
+                <path opacity=".7" d="M180 71V82" />
+                <rect x="177" width="6" y="74" height="5" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M180 190v-36" />
+                <path opacity=".7" d="M192 66V79" />
+                <rect x="189" width="6" y="71" height="3" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M192 190v-14" />
+                <path opacity=".7" d="M204 63V104" />
+                <rect x="201" width="6" y="71" height="25" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M204 190v-31" />
+                <path opacity=".7" d="M216 88V102" />
+                <rect x="213" width="6" y="94" height="2" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M216 190v-14" />
+                <path opacity=".7" d="M228 86V107" />
+                <rect x="225" width="6" y="94" height="5" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M228 190v-9" />
+                <path opacity=".7" d="M240 91V90" />
+                <rect x="237" width="6" y="82" height="17" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M240 190v-23" />
+                <path opacity=".7" d="M252 74V80" />
+                <rect x="249" width="6" y="72" height="10" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M252 190v-33" />
+                <path opacity=".7" d="M264 64V84" />
+                <rect x="261" width="6" y="72" height="4" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M264 190v-25" />
+                <path opacity=".7" d="M276 68V79" />
+                <rect x="273" width="6" y="71" height="5" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M276 190v-22" />
+                <path opacity=".7" d="M288 63V66" />
+                <rect x="285" width="6" y="58" height="13" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M288 190v-27" />
+                <path opacity=".7" d="M300 50V74" />
+                <rect x="297" width="6" y="58" height="8" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M300 190v-10" />
+                <path opacity=".7" d="M312 58V58" />
+                <rect x="309" width="6" y="50" height="16" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M312 190v-25" />
+                <path opacity=".7" d="M324 42V61" />
+                <rect x="321" width="6" y="50" height="3" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M324 190v-18" />
+                <path opacity=".7" d="M336 45V53" />
+                <rect x="333" width="6" y="45" height="8" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M336 190v-24" />
+                <path opacity=".7" d="M348 37V50" />
+                <rect x="345" width="6" y="42" height="3" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M348 190v-17" />
+                <path opacity=".7" d="M360 34V31" />
+                <rect x="357" width="6" y="23" height="19" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M360 190v-21" />
+                <path opacity=".7" d="M372 15V42" />
+                <rect x="369" width="6" y="23" height="11" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M372 190v-16" />
+                <path opacity=".7" d="M384 26V38" />
+                <rect x="381" width="6" y="30" height="4" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M384 190v-25" />
+                <path opacity=".7" d="M396 22V44" />
+                <rect x="393" width="6" y="30" height="6" fill="#201b11" />
+                <path opacity=".2" stroke-width="6" d="M396 190v-12" />
+                <path opacity=".7" d="M408 28V37" />
+                <rect x="405" width="6" y="29" height="7" fill="currentColor" />
+                <path opacity=".2" stroke-width="6" d="M408 190v-11" />
+                <path
+                  d="M0 155Q28 119 52 132T112 108T174 92T220 109T272 88T338 67T400 48"
+                  stroke-width="2.2"
+                  opacity=".88"
+                />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="meta">Personal project</span>
+              <h3>Stock research platform</h3>
+              <p>
+                A Spring Boot API that connects questions about a company to relevant news and returns the
+                supporting sources.
+              </p>
+              <ul class="tags">
+                <li>Java 17</li>
+                <li>Spring Boot</li>
+                <li>PostgreSQL</li>
+                <li>Gemini</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  class="read"
+                  type="button"
+                  data-open="detail0"
+                  aria-label="Read about Stock research platform"
+                >
+                  Case study
+                  <svg
+                    aria-hidden="true"
+                    class="icon plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg></button
+                ><a
+                  href="https://github.com/HarishKumark/ai-stock-research-backend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-link"
+                  aria-label="Stock research platform on GitHub"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+            <dialog id="detail0" aria-labelledby="p0-name">
+              <form method="dialog">
+                <button class="icon-link" aria-label="Close case study">
+                  <svg
+                    aria-hidden="true"
+                    class="icon close"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 5 14 14M5 19 19 5" />
+                  </svg>
+                </button>
+              </form>
+              <span class="meta">Personal project</span>
+              <h3 id="p0-name">Stock research platform</h3>
+              <ul class="tags">
+                <li>Java 17</li>
+                <li>Spring Boot</li>
+                <li>PostgreSQL</li>
+                <li>Gemini</li>
+              </ul>
+              <h4>The problem</h4>
+              <p>
+                What news could explain a change in a stock? A useful answer needs a trail back to the
+                original articles.
+              </p>
+              <h4>My approach</h4>
+              <p>
+                I built a semantic search service that filters by ticker, limits the evidence set and
+                sends matching news to Gemini. A React and TypeScript interface brings the analysis,
+                prices and news together.
+              </p>
+              <h4>What to look for</h4>
+              <p>
+                The backend handles an empty search before calling the model. The prompt asks for
+                citations and flags gaps in the evidence.
+              </p>
+              <div class="refs">
+                <a
+                  href="https://github.com/HarishKumark/ai-stock-research-backend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="source"
+                  aria-label="Backend"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                  >Backend</a
+                ><a
+                  href="https://github.com/HarishKumark/ai-stock-research-frontend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="source"
+                  aria-label="Frontend"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                  >Frontend</a
+                >
+              </div>
+            </dialog>
+          </article>
+          <article class="project p1" data-groups="ai">
+            <div class="cover">
+              <svg
+                viewBox="0 0 400 190"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                class="drawing"
+                fill="none"
+                stroke="currentColor"
+              >
+                <defs>
+                  <pattern id="dots1" width="15" height="15" patternUnits="userSpaceOnUse">
+                    <circle cx="5" cy="5" r=".75" fill="currentColor" stroke="none" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="190" fill="url(#dots1)" opacity=".27" stroke="none" />
+                <g transform="translate(12 -10)">
+                  <rect
+                    x="151"
+                    y="35"
+                    width="109"
+                    height="122"
+                    rx="9"
+                    stroke-width="1.7"
+                    fill="#1e1a30"
+                  />
+                  <path
+                    stroke-width="2"
+                    d="M169 61h39m-39 17h73m-73 13h60m-60 13h45m-45 13h69m-69 13h37"
+                  />
+                </g>
+                <g transform="translate(-5 -1)">
+                  <rect
+                    x="151"
+                    y="35"
+                    width="109"
+                    height="122"
+                    rx="9"
+                    stroke-width="1.7"
+                    fill="#1e1a30"
+                  />
+                  <path
+                    stroke-width="2"
+                    d="M169 61h39m-39 17h73m-73 13h60m-60 13h45m-45 13h69m-69 13h37"
+                  />
+                </g>
+                <g transform="translate(-22 8)">
+                  <rect
+                    x="151"
+                    y="35"
+                    width="109"
+                    height="122"
+                    rx="9"
+                    stroke-width="1.7"
+                    fill="#1e1a30"
+                  />
+                  <path
+                    stroke-width="2"
+                    d="M169 61h39m-39 17h73m-73 13h60m-60 13h45m-45 13h69m-69 13h37"
+                  />
+                </g>
+                <circle cx="231" cy="116" r="31" stroke-width="5" fill="#30274c" fill-opacity=".74" />
+                <path d="m254 139 23 23" stroke-width="8" stroke-linecap="round" />
+                <path d="m218 116 7-7m-7 7 7 7m19-7-7-7m7 7-7 7m-4-17-4 20" stroke-width="2.25" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="meta">Personal project</span>
+              <h3>Java interview assistant</h3>
+              <p>
+                A local study tool that answers Java questions from my own notes and shows the passages it
+                retrieved.
+              </p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>LangChain</li>
+                <li>Ollama</li>
+                <li>ChromaDB</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  class="read"
+                  type="button"
+                  data-open="detail1"
+                  aria-label="Read about Java interview assistant"
+                >
+                  Case study
+                  <svg
+                    aria-hidden="true"
+                    class="icon plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg></button
+                ><a
+                  href="https://github.com/HarishKumark/Java-Interview-RAG-Assistant"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-link"
+                  aria-label="Java interview assistant on GitHub"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+            <dialog id="detail1" aria-labelledby="p1-name">
+              <form method="dialog">
+                <button class="icon-link" aria-label="Close case study">
+                  <svg
+                    aria-hidden="true"
+                    class="icon close"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 5 14 14M5 19 19 5" />
+                  </svg>
+                </button>
+              </form>
+              <span class="meta">Personal project</span>
+              <h3 id="p1-name">Java interview assistant</h3>
+              <ul class="tags">
+                <li>Python</li>
+                <li>LangChain</li>
+                <li>Ollama</li>
+                <li>ChromaDB</li>
+              </ul>
+              <h4>The problem</h4>
+              <p>
+                I wanted to practise Java interview questions and be able to check each answer against my
+                study material.
+              </p>
+              <h4>My approach</h4>
+              <p>
+                I split the documents into overlapping passages and used nomic-embed-text to index them in
+                ChromaDB. A query retrieves the three closest passages for a local Qwen model.
+              </p>
+              <h4>What to look for</h4>
+              <p>
+                I built both an explicit Python workflow and a LangChain expression chain. I can inspect
+                source filenames and distance scores to tell whether a poor answer began with retrieval.
+              </p>
+              <div class="refs">
+                <a
+                  href="https://github.com/HarishKumark/Java-Interview-RAG-Assistant"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="source"
+                  aria-label="View source"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                  >View source</a
+                >
+              </div>
+            </dialog>
+          </article>
+          <article class="project p2" data-groups="backend">
+            <div class="cover">
+              <svg
+                viewBox="0 0 400 190"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                class="drawing"
+                fill="none"
+                stroke="currentColor"
+              >
+                <defs>
+                  <pattern id="dots2" width="15" height="15" patternUnits="userSpaceOnUse">
+                    <circle cx="5" cy="5" r=".75" fill="currentColor" stroke="none" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="190" fill="url(#dots2)" opacity=".27" stroke="none" />
+                <path d="M-2 20C120 20 90 95 200 95 S280 20 402 20" opacity=".74" stroke-width="1.35" />
+                <circle cx="50" cy="24.8" r="4" fill="currentColor" />
+                <circle cx="351" cy="24.8" r="4" fill="currentColor" />
+                <path d="M-2 45C120 45 90 95 200 95 S280 45 402 45" opacity=".74" stroke-width="1.35" />
+                <circle cx="50" cy="48.2" r="4" fill="currentColor" />
+                <circle cx="351" cy="48.2" r="4" fill="currentColor" />
+                <path d="M-2 70C120 70 90 95 200 95 S280 70 402 70" opacity=".74" stroke-width="1.35" />
+                <circle cx="50" cy="71.6" r="4" fill="currentColor" />
+                <circle cx="351" cy="71.6" r="4" fill="currentColor" />
+                <path d="M-2 95C120 95 90 95 200 95 S280 95 402 95" opacity=".74" stroke-width="1.35" />
+                <circle cx="50" cy="95.0" r="4" fill="currentColor" />
+                <circle cx="351" cy="95.0" r="4" fill="currentColor" />
+                <path
+                  d="M-2 120C120 120 90 95 200 95 S280 120 402 120"
+                  opacity=".74"
+                  stroke-width="1.35"
+                />
+                <circle cx="50" cy="118.4" r="4" fill="currentColor" />
+                <circle cx="351" cy="118.4" r="4" fill="currentColor" />
+                <path
+                  d="M-2 145C120 145 90 95 200 95 S280 145 402 145"
+                  opacity=".74"
+                  stroke-width="1.35"
+                />
+                <circle cx="50" cy="141.8" r="4" fill="currentColor" />
+                <circle cx="351" cy="141.8" r="4" fill="currentColor" />
+                <path
+                  d="M-2 170C120 170 90 95 200 95 S280 170 402 170"
+                  opacity=".74"
+                  stroke-width="1.35"
+                />
+                <circle cx="50" cy="165.2" r="4" fill="currentColor" />
+                <circle cx="351" cy="165.2" r="4" fill="currentColor" />
+                <rect x="154" y="49" width="92" height="92" rx="22" fill="#102427" stroke-width="1.5" />
+                <g stroke-width="5" fill="#102427">
+                  <path d="M196 70v50m0-25 24-14m-24 14 24 14" />
+                  <circle cx="196" cy="68" r="6" />
+                  <circle cx="196" cy="122" r="6" />
+                  <circle cx="196" cy="95" r="11" />
+                  <circle cx="219" cy="80" r="6" />
+                  <circle cx="219" cy="110" r="6" />
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="meta">Personal project</span>
+              <h3>Kafka event processing</h3>
+              <p>
+                A pair of Spring Boot services for publishing customer events and receiving them through a
+                Kafka listener.
+              </p>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Apache Kafka</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  class="read"
+                  type="button"
+                  data-open="detail2"
+                  aria-label="Read about Kafka event processing"
+                >
+                  Case study
+                  <svg
+                    aria-hidden="true"
+                    class="icon plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg></button
+                ><a
+                  href="https://github.com/HarishKumark/KafkaProducer"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-link"
+                  aria-label="Kafka event processing on GitHub"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+            <dialog id="detail2" aria-labelledby="p2-name">
+              <form method="dialog">
+                <button class="icon-link" aria-label="Close case study">
+                  <svg
+                    aria-hidden="true"
+                    class="icon close"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 5 14 14M5 19 19 5" />
+                  </svg>
+                </button>
+              </form>
+              <span class="meta">Personal project</span>
+              <h3 id="p2-name">Kafka event processing</h3>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Apache Kafka</li>
+              </ul>
+              <h4>The problem</h4>
+              <p>
+                How can a service tell whether Kafka has accepted an event, and what happens once a
+                consumer reads it?
+              </p>
+              <h4>My approach</h4>
+              <p>
+                The producer uses KafkaTemplate to send messages and customer objects. A completion
+                callback reports an offset or a send failure. The second service listens for customer
+                events as part of a consumer group.
+              </p>
+              <h4>What to look for</h4>
+              <p>
+                Separating the two applications makes it easier to follow the difference between a broker
+                acknowledgement and a consumer processing the event.
+              </p>
+              <div class="refs">
+                <a
+                  href="https://github.com/HarishKumark/KafkaProducer"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="source"
+                  aria-label="Producer"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                  >Producer</a
+                ><a
+                  href="https://github.com/HarishKumark/KafkaConsumer"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="source"
+                  aria-label="Consumer"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                  >Consumer</a
+                >
+              </div>
+            </dialog>
+          </article>
+          <article class="project p3" data-groups="ai">
+            <div class="cover">
+              <svg
+                viewBox="0 0 400 190"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                class="drawing"
+                fill="none"
+                stroke="currentColor"
+              >
+                <defs>
+                  <pattern id="dots3" width="15" height="15" patternUnits="userSpaceOnUse">
+                    <circle cx="5" cy="5" r=".75" fill="currentColor" stroke="none" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="190" fill="url(#dots3)" opacity=".27" stroke="none" />
+                <path
+                  opacity="1.00"
+                  transform="translate(0 -14)"
+                  d="M0 100H80l16-21 20 42 19-21h28l13-56 17 92 20-114 17 78h28l14-31 18 51 11-20h105"
+                  stroke-width="1.8"
+                />
+                <path
+                  opacity="0.86"
+                  transform="translate(0 -8)"
+                  d="M0 100H80l16-21 20 42 19-21h28l13-56 17 92 20-114 17 78h28l14-31 18 51 11-20h105"
+                  stroke-width="1.8"
+                />
+                <path
+                  opacity="0.72"
+                  transform="translate(0 -2)"
+                  d="M0 100H80l16-21 20 42 19-21h28l13-56 17 92 20-114 17 78h28l14-31 18 51 11-20h105"
+                  stroke-width="1.8"
+                />
+                <path
+                  opacity="0.57"
+                  transform="translate(0 4)"
+                  d="M0 100H80l16-21 20 42 19-21h28l13-56 17 92 20-114 17 78h28l14-31 18 51 11-20h105"
+                  stroke-width="1.8"
+                />
+                <path
+                  opacity="0.43"
+                  transform="translate(0 10)"
+                  d="M0 100H80l16-21 20 42 19-21h28l13-56 17 92 20-114 17 78h28l14-31 18 51 11-20h105"
+                  stroke-width="1.8"
+                />
+                <path
+                  opacity="0.29"
+                  transform="translate(0 16)"
+                  d="M0 100H80l16-21 20 42 19-21h28l13-56 17 92 20-114 17 78h28l14-31 18 51 11-20h105"
+                  stroke-width="1.8"
+                />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="meta">Personal prototype</span>
+              <h3>Incident knowledge search</h3>
+              <p>
+                Searches an incident guide by meaning and gives the model the source page for each
+                retrieved passage.
+              </p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>MiniLM</li>
+                <li>ChromaDB</li>
+                <li>LangChain</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  class="read"
+                  type="button"
+                  data-open="detail3"
+                  aria-label="Read about Incident knowledge search"
+                >
+                  Case study
+                  <svg
+                    aria-hidden="true"
+                    class="icon plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg></button
+                ><a
+                  href="https://github.com/HarishKumark/ai_project/blob/main/RAG/rag.py"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-link"
+                  aria-label="Incident knowledge search on GitHub"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+            <dialog id="detail3" aria-labelledby="p3-name">
+              <form method="dialog">
+                <button class="icon-link" aria-label="Close case study">
+                  <svg
+                    aria-hidden="true"
+                    class="icon close"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 5 14 14M5 19 19 5" />
+                  </svg>
+                </button>
+              </form>
+              <span class="meta">Personal prototype</span>
+              <h3 id="p3-name">Incident knowledge search</h3>
+              <ul class="tags">
+                <li>Python</li>
+                <li>MiniLM</li>
+                <li>ChromaDB</li>
+                <li>LangChain</li>
+              </ul>
+              <h4>The problem</h4>
+              <p>
+                Incident reports often describe the same symptom in different words. I wanted to find
+                potential matches without knowing the original wording.
+              </p>
+              <h4>My approach</h4>
+              <p>
+                I read a PDF page by page, retained the page numbers and split the text into overlapping
+                chunks. MiniLM turns each chunk into a vector, and ChromaDB finds the three closest
+                matches.
+              </p>
+              <h4>What to look for</h4>
+              <p>
+                The prompt asks for evidence-backed investigation steps and references. Page numbers and
+                distance scores make it possible to inspect the matches directly.
+              </p>
+              <div class="refs">
+                <a
+                  href="https://github.com/HarishKumark/ai_project/blob/main/RAG/rag.py"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="source"
+                  aria-label="View source"
+                  ><svg
+                    aria-hidden="true"
+                    class="icon github"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      stroke="none"
+                      d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+                    /></svg
+                  >View source</a
+                >
+              </div>
+            </dialog>
+          </article>
+          <article class="project p4" data-groups="backend">
+            <div class="cover">
+              <svg
+                viewBox="0 0 400 190"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                class="drawing"
+                fill="none"
+                stroke="currentColor"
+              >
+                <defs>
+                  <pattern id="dots4" width="15" height="15" patternUnits="userSpaceOnUse">
+                    <circle cx="5" cy="5" r=".75" fill="currentColor" stroke="none" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="190" fill="url(#dots4)" opacity=".27" stroke="none" />
+                <path d="M0 55H400" stroke-dasharray="3 7" opacity=".5" />
+                <circle cx="102" cy="55" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M96 55l4 4 8-9" stroke-width="2.6" />
+                <circle cx="151" cy="55" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M145 55l4 4 8-9" stroke-width="2.6" />
+                <circle cx="200" cy="55" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M194 55l4 4 8-9" stroke-width="2.6" />
+                <circle cx="249" cy="55" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M243 55l4 4 8-9" stroke-width="2.6" />
+                <circle cx="298" cy="55" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M292 55l4 4 8-9" stroke-width="2.6" />
+                <path d="M0 95H400" stroke-dasharray="3 7" opacity=".5" />
+                <circle cx="102" cy="95" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M96 95l4 4 8-9" stroke-width="2.6" />
+                <circle cx="151" cy="95" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M145 95l4 4 8-9" stroke-width="2.6" />
+                <circle cx="200" cy="95" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M194 95l4 4 8-9" stroke-width="2.6" />
+                <circle cx="249" cy="95" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M243 95l4 4 8-9" stroke-width="2.6" />
+                <circle cx="298" cy="95" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M292 95l4 4 8-9" stroke-width="2.6" />
+                <path d="M0 135H400" stroke-dasharray="3 7" opacity=".5" />
+                <circle cx="102" cy="135" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M96 135l4 4 8-9" stroke-width="2.6" />
+                <circle cx="151" cy="135" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M145 135l4 4 8-9" stroke-width="2.6" />
+                <circle cx="200" cy="135" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M194 135l4 4 8-9" stroke-width="2.6" />
+                <circle cx="249" cy="135" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M243 135l4 4 8-9" stroke-width="2.6" />
+                <circle cx="298" cy="135" r="14" fill="#141f1e" stroke-width="1.4" />
+                <path d="M292 135l4 4 8-9" stroke-width="2.6" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="meta">Professional work</span>
+              <h3>Testing public services</h3>
+              <p>
+                I traced a broken registration journey across nine performance tests and brought the
+                scripts back in line with the service.
+              </p>
+              <ul class="tags">
+                <li>Scala</li>
+                <li>Gatling</li>
+                <li>Jenkins</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  class="read"
+                  type="button"
+                  data-open="detail4"
+                  aria-label="Read about Testing public services"
+                >
+                  Case study
+                  <svg
+                    aria-hidden="true"
+                    class="icon plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <dialog id="detail4" aria-labelledby="p4-name">
+              <form method="dialog">
+                <button class="icon-link" aria-label="Close case study">
+                  <svg
+                    aria-hidden="true"
+                    class="icon close"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 5 14 14M5 19 19 5" />
+                  </svg>
+                </button>
+              </form>
+              <span class="meta">Professional work</span>
+              <h3 id="p4-name">Testing public services</h3>
+              <ul class="tags">
+                <li>Scala</li>
+                <li>Gatling</li>
+                <li>Jenkins</li>
+              </ul>
+              <h4>The problem</h4>
+              <p>
+                Several registration tests reached the declaration step and failed. The failure alone did
+                not show whether the service or the automated journey was wrong.
+              </p>
+              <h4>My approach</h4>
+              <p>
+                I compared the requests in the Gatling scripts with the browser journey. A request for a
+                progress page was missing before the declaration.
+              </p>
+              <h4>Outcome</h4>
+              <p>
+                I updated all nine affected test journeys and verified the changes locally. This work was
+                part of a wider effort to maintain automated checks for release pipelines.
+              </p>
+              <div class="refs"></div>
+            </dialog>
+          </article>
+          <article class="project p5" data-groups="backend">
+            <div class="cover">
+              <svg
+                viewBox="0 0 400 190"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                class="drawing"
+                fill="none"
+                stroke="currentColor"
+              >
+                <defs>
+                  <pattern id="dots5" width="15" height="15" patternUnits="userSpaceOnUse">
+                    <circle cx="5" cy="5" r=".75" fill="currentColor" stroke="none" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="190" fill="url(#dots5)" opacity=".27" stroke="none" />
+                <path opacity="0.24" d="M-15 110C115 145 92 5 195 100S300 -52 425 118" />
+                <path opacity="0.27" d="M-15 112C115 139 92 15 195 101S300 -42 425 115" />
+                <path opacity="0.30" d="M-15 114C115 133 92 25 195 102S300 -32 425 112" />
+                <path opacity="0.33" d="M-15 116C115 127 92 35 195 100S300 -22 425 109" />
+                <path opacity="0.36" d="M-15 118C115 121 92 45 195 101S300 -12 425 106" />
+                <path opacity="0.39" d="M-15 120C115 115 92 55 195 102S300 -2 425 103" />
+                <path opacity="0.42" d="M-15 122C115 109 92 65 195 100S300 8 425 100" />
+                <path opacity="0.45" d="M-15 124C115 103 92 75 195 101S300 18 425 97" />
+                <path opacity="0.48" d="M-15 126C115 97 92 85 195 102S300 28 425 94" />
+                <path opacity="0.51" d="M-15 128C115 91 92 95 195 100S300 38 425 91" />
+                <path opacity="0.54" d="M-15 130C115 85 92 105 195 101S300 48 425 88" />
+                <path opacity="0.57" d="M-15 132C115 79 92 115 195 102S300 58 425 85" />
+                <path opacity="0.60" d="M-15 134C115 73 92 125 195 100S300 68 425 82" />
+                <path opacity="0.63" d="M-15 136C115 67 92 135 195 101S300 78 425 79" />
+                <path opacity="0.66" d="M-15 138C115 61 92 145 195 102S300 88 425 76" />
+                <path opacity="0.69" d="M-15 140C115 55 92 155 195 100S300 98 425 73" />
+                <path opacity="0.72" d="M-15 142C115 49 92 165 195 101S300 108 425 70" />
+                <path opacity="0.75" d="M-15 144C115 43 92 175 195 102S300 118 425 67" />
+                <path opacity="0.78" d="M-15 146C115 37 92 185 195 100S300 128 425 64" />
+                <path opacity="0.81" d="M-15 148C115 31 92 195 195 101S300 138 425 61" />
+                <path opacity="0.84" d="M-15 150C115 25 92 205 195 102S300 148 425 58" />
+                <path opacity="0.87" d="M-15 152C115 19 92 215 195 100S300 158 425 55" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="meta">Professional work</span>
+              <h3>Market data and trading signals</h3>
+              <p>
+                I prepared Refinitiv market data, trained a Java model and checked the buy and sell
+                signals it generated.
+              </p>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Refinitiv</li>
+                <li>Data validation</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  class="read"
+                  type="button"
+                  data-open="detail5"
+                  aria-label="Read about Market data and trading signals"
+                >
+                  Case study
+                  <svg
+                    aria-hidden="true"
+                    class="icon plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <dialog id="detail5" aria-labelledby="p5-name">
+              <form method="dialog">
+                <button class="icon-link" aria-label="Close case study">
+                  <svg
+                    aria-hidden="true"
+                    class="icon close"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m5 5 14 14M5 19 19 5" />
+                  </svg>
+                </button>
+              </form>
+              <span class="meta">Professional work</span>
+              <h3 id="p5-name">Market data and trading signals</h3>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Refinitiv</li>
+                <li>Data validation</li>
+              </ul>
+              <h4>The problem</h4>
+              <p>
+                When a trading signal looks unexpected, the cause can be in the input data, the
+                calculation or the model itself.
+              </p>
+              <h4>My approach</h4>
+              <p>
+                At Level E Research I retrieved, cleaned and validated market data. I trained a Java-based
+                model and traced discrepancies across each stage with the product team.
+              </p>
+              <h4>Outcome</h4>
+              <p>
+                I checked the model outputs against the prepared data, investigated defects and tested
+                changes before release.
+              </p>
+              <div class="refs"></div>
+            </dialog>
+          </article>
+        </div>
+        <div class="end-projects">
+          <button type="button" id="more-work" class="btn" hidden>Show all projects</button>
+          <span class="visually-hidden" aria-live="polite" id="count"></span>
+        </div>
+      </section>
+      <section id="experience" class="wrap section" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience<span>.</span></h2>
+        <div class="roles">
+          <details class="role">
+            <summary>
+              <span class="period">Jun 2024 – Present</span
+              ><span
+                ><strong>Accenture</strong
+                ><span class="muted">Custom Software Engineering Senior Analyst</span></span
+              >
+              <span class="summary"
+                >I develop and test Scala services on an AWS-hosted government platform. I also support
+                releases and investigate production incidents.</span
+              ><svg
+                aria-hidden="true"
+                class="icon plus"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16M12 4v16" />
+              </svg>
+            </summary>
+            <div class="more">
+              <span class="meta">Newcastle, UK · Hybrid</span>
+              <p>
+                I added server-side upload validation for people using a service without JavaScript. I’ve
+                also worked on Scala 3 upgrades, migrated Cucumber journeys to ScalaTest and traced a
+                failed MongoDB lookup to mismatched timestamps.
+              </p>
+            </div>
+          </details>
+          <details class="role">
+            <summary>
+              <span class="period">Sep 2022 – May 2024</span
+              ><span
+                ><strong>Level E Research</strong
+                ><span class="muted">Software Development Engineer</span></span
+              >
+              <span class="summary"
+                >I worked on a Java trading model and validated the market data behind its buy and sell
+                signals.</span
+              ><svg
+                aria-hidden="true"
+                class="icon plus"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16M12 4v16" />
+              </svg>
+            </summary>
+            <div class="more">
+              <span class="meta">Edinburgh, UK</span>
+              <p>
+                I retrieved financial data from Refinitiv, cleaned it for model training and checked
+                calculations and outputs. I also worked with business stakeholders on Java and React
+                changes.
+              </p>
+            </div>
+          </details>
+          <details class="role">
+            <summary>
+              <span class="period">Jul 2018 – Sep 2020</span
+              ><span><strong>IMI Mobiles</strong><span class="muted">Software Engineer</span></span>
+              <span class="summary"
+                >I developed REST APIs and microservices in Java and Spring Boot for enterprise
+                applications.</span
+              ><svg
+                aria-hidden="true"
+                class="icon plus"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16M12 4v16" />
+              </svg>
+            </summary>
+            <div class="more">
+              <span class="meta">Hyderabad, India</span>
+              <p>
+                I implemented authenticated access with Spring Security, wrote JUnit tests, reviewed
+                changes and supported deployments.
+              </p>
+            </div>
+          </details>
+          <details class="role">
+            <summary>
+              <span class="period">Dec 2017 – Jul 2018</span
+              ><span
+                ><strong>Enterprise Signals India</strong
+                ><span class="muted">Software Engineer</span></span
+              >
+              <span class="summary"
+                >I built Java features and SOAP integrations for enterprise web applications.</span
+              ><svg
+                aria-hidden="true"
+                class="icon plus"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16M12 4v16" />
+              </svg>
+            </summary>
+            <div class="more">
+              <span class="meta">Hyderabad, India</span>
+              <p>I also worked on Thymeleaf pages and traced defects across the frontend and backend.</p>
+            </div>
+          </details>
+          <details class="role">
+            <summary>
+              <span class="period">Jul 2014 – Dec 2017</span
+              ><span
+                ><strong>Head Infotech India</strong><span class="muted">Software Engineer</span></span
+              >
+              <span class="summary"
+                >I maintained Java and Spring applications and integrated AngularJS interfaces.</span
+              ><svg
+                aria-hidden="true"
+                class="icon plus"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16M12 4v16" />
+              </svg>
+            </summary>
+            <div class="more">
+              <span class="meta">Hyderabad, India</span>
+              <p>
+                I investigated application defects, worked with the frontend team and supported Maven
+                builds and deployments.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+      <section id="tools" class="wrap section columns" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills<span>.</span></h2>
+        <div>
+          <div class="skill">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>Java 8, 11, 17, 21</li>
+              <li>Scala 2 & 3</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>TypeScript</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Backend & data</h3>
+            <ul class="tags">
+              <li>Spring Boot</li>
+              <li>Play Framework</li>
+              <li>REST</li>
+              <li>Apache Kafka</li>
+              <li>MongoDB</li>
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>Oracle</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Applied AI</h3>
+            <ul class="tags">
+              <li>LangChain</li>
+              <li>Ollama</li>
+              <li>ChromaDB</li>
+              <li>Pinecone</li>
+              <li>RAG</li>
+              <li>Sentence Transformers</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Quality engineering</h3>
+            <ul class="tags">
+              <li>JUnit</li>
+              <li>Mockito</li>
+              <li>ScalaTest</li>
+              <li>WireMock</li>
+              <li>Selenium</li>
+              <li>Gatling</li>
+              <li>Cucumber</li>
+              <li>Testcontainers</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Delivery & operations</h3>
+            <ul class="tags">
+              <li>AWS</li>
+              <li>Docker</li>
+              <li>Jenkins</li>
+              <li>Git</li>
+              <li>Maven</li>
+              <li>sbt</li>
+              <li>Kibana</li>
+              <li>Grafana</li>
+              <li>PagerDuty</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="certifications" class="wrap section columns" aria-labelledby="cert-title">
+        <h2 id="cert-title">Certifications<span>.</span></h2>
+        <ul class="certs">
+          <li>
+            <svg
+              aria-hidden="true"
+              class="icon cert"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8.5" r="6.5" />
+              <path d="M8 14 6 22l6-3 6 3-2-8M9 8l2 2 4-4" />
+            </svg>
+            <div>
+              <h3>Claude Certified Developer – Foundations</h3>
+              <p>Anthropic · CCDV-F</p>
+            </div>
+          </li>
+          <li>
+            <svg
+              aria-hidden="true"
+              class="icon cert"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8.5" r="6.5" />
+              <path d="M8 14 6 22l6-3 6 3-2-8M9 8l2 2 4-4" />
+            </svg>
+            <div>
+              <h3>AWS Certified Cloud Practitioner</h3>
+              <p>Amazon Web Services · CLF-C02</p>
+            </div>
+          </li>
+          <li>
+            <svg
+              aria-hidden="true"
+              class="icon cert"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8.5" r="6.5" />
+              <path d="M8 14 6 22l6-3 6 3-2-8M9 8l2 2 4-4" />
+            </svg>
+            <div>
+              <h3>Professional Scrum Master I</h3>
+              <p>Scrum.org · PSM I</p>
+            </div>
+          </li>
+          <li>
+            <svg
+              aria-hidden="true"
+              class="icon cert"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8.5" r="6.5" />
+              <path d="M8 14 6 22l6-3 6 3-2-8M9 8l2 2 4-4" />
+            </svg>
+            <div>
+              <h3>Technology Architect Associate</h3>
+              <p>Accenture</p>
+            </div>
+          </li>
+          <li>
+            <svg
+              aria-hidden="true"
+              class="icon cert"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8.5" r="6.5" />
+              <path d="M8 14 6 22l6-3 6 3-2-8M9 8l2 2 4-4" />
+            </svg>
+            <div>
+              <h3>Gen AI for Delivery Practitioners</h3>
+              <p>Accenture · Level 2 training</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <h2 id="contact-title">Get in touch<span>.</span></h2>
+          <p>I’m based in Edinburgh and open to backend and applied AI roles across the UK.</p>
+          <div class="email">
+            <a href="mailto:khharish2@gmail.com">khharish2@gmail.com</a>
+            <button type="button" class="icon-link" id="copy" aria-label="Copy email address">
+              <svg
+                aria-hidden="true"
+                class="icon copy"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="8" y="8" width="13" height="13" rx="2" />
+                <path d="M5 16H3V3h13v2" />
+              </svg>
+            </button>
+            <span id="copy-status" role="status"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>© <span id="year">2026</span> Harish Kumar Korada</span>
+      <div>
+        <a
+          href="https://github.com/HarishKumark"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="source"
+          aria-label="GitHub"
+          ><svg
+            aria-hidden="true"
+            class="icon github"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              fill="currentColor"
+              stroke="none"
+              d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18A11 11 0 0 1 12 6.36c.98 0 1.96.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.82 1.18 1.84 1.18 3.1 0 4.41-2.68 5.38-5.24 5.67.41.36.78 1.06.78 2.14v3.13c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"
+            /></svg
+          >GitHub</a
+        >
+        <a
+          href="https://www.linkedin.com/in/korada-harish-kumar/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="source"
+          aria-label="LinkedIn"
+          ><svg
+            aria-hidden="true"
+            class="icon linkedin"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              fill="currentColor"
+              stroke="none"
+              d="M3.35 1.5h17.3a1.85 1.85 0 0 1 1.85 1.85v17.3a1.85 1.85 0 0 1-1.85 1.85H3.35a1.85 1.85 0 0 1-1.85-1.85V3.35A1.85 1.85 0 0 1 3.35 1.5ZM5 9.4V19h3V9.4H5Zm1.5-4.9A1.75 1.75 0 1 0 6.5 8a1.75 1.75 0 0 0 0-3.5ZM10 9.4V19h3v-4.8c0-1.4.42-2.42 1.86-2.42s1.64 1.16 1.64 2.52V19h3v-5.26c0-2.83-.78-4.6-3.52-4.6-1.44 0-2.53.76-3.02 1.58V9.4H10Z"
+              fill-rule="evenodd"
+            /></svg
+          >LinkedIn</a
+        ><a href="#top">Back to top</a>
+      </div>
+    </footer>
+    <script src="art.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
